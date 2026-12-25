@@ -1,6 +1,6 @@
 # MertGameDevAI — AAA Game Development Agent Toolkit
 
-A modular prompt + skill + agent toolkit for AI-assisted game development, with a focus on high-fidelity 3D, realistic off-road vehicles, browser games, Unreal Engine 5, Babylon.js, Three.js and WebGPU.
+A modular prompt + skill + agent toolkit for AI-assisted game development, with a focus on high-fidelity 3D, realistic off-road vehicles, browser games, (1—-12 and skıll), Babylon.js, Three.js and WebGPU.
 
 > This repository is an agent instruction/toolkit. It does not itself contain a game engine, commercial assets, or guarantee native 4K/HDR output. Those depend on the chosen engine, hardware, display, assets and implementation.
 
